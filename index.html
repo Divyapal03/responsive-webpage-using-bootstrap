@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" style="color:chartreuse"><b>CNCWEB</b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar" aria-controls="mynavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">ABOUT US</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">PRODUCT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">TRAINING</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">CONTACT US</a>
+        </li>
+      </ul>
+      <ul class="navbar-nav mb-2 mb-lg-0">
+  <li class="nav-item">
+    <a class="nav-link" href="#"><i class="bi bi-person"></i> Sign Up</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+  </li>
+</ul>
+<form class="d-flex ms-3" role="search">
+  <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+  <button class="btn btn-outline-success" type="submit">
+    <i class="bi bi-search"></i>
+  </button>
+</form>
+      <!-- <ul class="nav navbar-nav navbar-light">
+        <li>
+            <a href="#"><span class="glyphicon glyphicon-user"></span>Sign Up</a>
+        </li>
+        <li>
+            <a href="#"><span class="glyphion glyphicon-log-in"></span>Login</a>
+        </li>
+      </ul>
+      <form class="navbar-form navbar-right" action="#" method="post">
+        <div class="input-group">
+            <input type="search" class="form-control" placeholder="search">
+            <div class="input-group-btn">
+                <button class="btn btn-default" type="search">
+                    <i class="glyphicon glyphicon-search"></i>
+                </button>
+            </div>
+        </div>
+      </form> -->
+    </div>
+  </div>
+</nav>
+    <!-- <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button class="navbar-toggle" type="button"
+                data-toggle="collapse" data-targets="">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand " href="#">
+                <span style="color:chartreuse"><b>CNCWEB</b>
+                </span>
+            </a>
+            </div>
+            <div class="collapse navbar-collapse" id="mynavbar">
+              <span class="navbar-toggler-icon"></span>
+              <ul class="nav navbar-nav">
+                <li class="active">
+                    <a href="#" class="nav-link">HOME</a>
+                </li>
+                 <li class="active">
+                    <a href="#" class="nav-link">ABOUT US</a>
+                </li>
+                 <li class="active">
+                    <a href="#" class="nav-link">PRODUCT</a>
+                </li>
+                 <li class="active">
+                    <a href="#" class="nav-link">TRAINING</a>
+                </li>
+                 <li class="active">
+                    <a href="#" class="nav-link">CONTACT US</a>
+                </li>
+              </ul>
+            </div>
+        </div>
+    </nav> -->
+    <div class="container">
+        <h1 class="text-success text-center">Contact Us</h1><br>
+        <div class="col-lg-8 m-auto">
+            <form id="myform" action="#" class="bg-light p-4 rounded" method="post">
+                <div class="form-group mb-3">
+                    <label for="name">Name:</label>
+                    <input type="text" class="form-control"
+                   name="name"  placeholder="Full Name">
+                    <span id="username" class="text-danger font-weight-bold"></span>
+                </div>
+
+                 <div class="form-group mb-3">
+                    <label for="name">Email Id:</label>
+                    <input type="email" class="form-control"
+                    name="email" placeholder="example@domain.com">
+                    <span id="emailid" class="text-danger font-weight-bold"></span>
+                </div>
+
+                 <div class="form-group mb=3">
+                    <label for="phone">Contact No:</label>
+                    <input type="tel" class="form-control"
+                   name="phone"  placeholder="Contact No.">
+                    <span id="phone no" class="text-danger font-weight-bold"></span>
+                </div>
+
+                 <div class="form-group mb=3">
+                    <label for="comment">comments</label>
+                    <textarea class="form-control" name="comment" rows="5" style="resize: none;"></textarea>
+                    <span id="commentbox" class="text-danger font-weight-bold"></span>
+                </div>
+                <button type="submit" value="submit" class="btn btn-success btn-lg">submit</button>
+            </form>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-validator/0.5.3/js/bootstrapValidator.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+           $('#myform').bootstrapValidator({
+            
+            fields:{
+                name:{
+                    validators:{
+                       stringLength:{
+                            min:2,
+                        },
+                        notEmpty:{
+                            message:'Please enter your name'
+                        }
+                    }
+                },
+                email:{
+                    validators:{
+                        notEmpty:{
+                            message:'Please enter your email id'
+                        },
+                        emailAddress:{
+                            message:'please enter a valid email address'
+                        }
+                    }
+                },
+                phone:{
+                    validators:{
+                        notEmpty:{
+                            message:'Please Enter your contact number'
+                        },
+                        phone:{
+                            country:'IN',
+                            message:'Please enter a valid phone number'
+                        }
+                    }
+                },
+                comment:{
+                    validators:{
+                        stringLength:{
+                            min:10,
+                            max:200,
+                            message:'please enter at least 10 characters and maximum 200 characters'
+                        },
+                        notEmpty:{
+                            message:'Please enter comments'
+                        }
+                    }
+                }
+            }
+           });
+        });
+    </script>
+</body>
+</html>
